@@ -1,0 +1,44 @@
+{
+  "repository": "BeastLabX/downloads",
+  "apps": [
+    {
+      "id": "camp-and-catch",
+      "name": "Camp & Catch",
+      "description": "Record campsites and fishing catches, with photos and notes.",
+      "status": "official",
+      "ads": "none",
+      "icon": null,
+      "minAndroid": null,
+      "privacy": null,
+      "terms": null,
+      "signed": false,
+      "releases": []
+    },
+    {
+      "id": "bunker-nation",
+      "name": "Bunker Nation",
+      "description": "An underground survival and base-building game.",
+      "status": "beta",
+      "ads": "none",
+      "icon": null,
+      "minAndroid": null,
+      "privacy": null,
+      "terms": null,
+      "signed": false,
+      "releases": []
+    },
+    {
+      "id": "trigger-frenzy",
+      "name": "Trigger Frenzy",
+      "description": "A stylised mobile first-person shooter prototype.",
+      "status": "prototype",
+      "ads": "none",
+      "icon": "assets/trigger/icon.webp",
+      "minAndroid": null,
+      "privacy": null,
+      "terms": null,
+      "signed": false,
+      "releases": []
+    }
+  ]
+}
