@@ -9,7 +9,7 @@ Create the public repository BeastLabX/downloads (no application source or signi
 1. Build the signed release APK using the correct permanent package name and signing key; increase versionCode for updates. Keep signing material private.
 2. Test install and update, check Android compatibility and applicable developer verification, and scan the exact APK with VirusTotal. Do not upload private builds or secrets.
 3. Add app-specific privacy and terms HTML files to the website. Check that the policy matches the actual app and any advertising or cloud services.
-4. Publish a GitHub release with a unique tag (e.g. camp-and-catch-v1.0.0) and attach the APK with a simple filename. Do not overwrite an existing released APK.
+4. Publish a GitHub release with a unique tag (e.g. black-and-white-v1.0.0) and attach the APK with a simple filename. Do not overwrite an existing released APK.
 5. Update the app entry in assets/downloads.json: set signed to true, minAndroid (e.g. "8.0"), privacy and terms relative page paths, and optionally icon. Add the newest release at the start of releases, using the exact GitHub tag and asset filename. Keep the three previous releases in the list. Remove any unsafe or withdrawn version immediately.
 6. Verify the page, download link, security report and installation. The website fetches per-version download counts and actual file size from GitHub; when unavailable it shows "Unavailable" for counts and uses the configured file size.
 
