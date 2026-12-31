@@ -125,6 +125,19 @@
           ]
         }
       ]
+    },
+    {
+      "id": "camp-and-catch",
+      "name": "Camp & Catch",
+      "description": "Keep an offline log of your camping trips and fishing catches, and share your adventures with others.",
+      "status": "coming-soon",
+      "ads": null,
+      "icon": "assets/camp-and-catch/icon.webp",
+      "minAndroid": null,
+      "privacy": null,
+      "terms": null,
+      "signed": false,
+      "releases": []
     }
   ]
 }
