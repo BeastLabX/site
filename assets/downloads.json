@@ -131,13 +131,25 @@
       "name": "Camp & Catch",
       "description": "Keep an offline log of your camping trips and fishing catches, and share your adventures with others.",
       "status": "official",
-      "ads": null,
+      "ads": "none",
       "icon": "assets/camp-and-catch/icon.png",
       "minAndroid": "8.0",
-      "privacy": null,
-      "terms": null,
+      "privacy": "camp-and-catch-privacy.html",
+      "terms": "camp-and-catch-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "camp-and-catch-v2.0",
+          "asset": "CampNCatch-v2.0.apk",
+          "version": "2.0",
+          "date": "2026-12-31",
+          "sizeBytes": 19507003,
+          "virusTotal": "https://www.virustotal.com/gui/file/2958859b55e8f7bbce6a85729b36db1c0e769bf9763384021c5e5702ca64a981",
+          "notes": [
+            "Version 2.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "more-coming-soon",
