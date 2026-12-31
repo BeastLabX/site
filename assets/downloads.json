@@ -21,10 +21,10 @@
       "status": "official",
       "ads": "none",
       "icon": "assets/bunker-nation/icon.webp",
-      "minAndroid": null,
+      "minAndroid": "8.0",
       "privacy": null,
       "terms": null,
-      "signed": false,
+      "signed": true,
       "releases": []
     },
     {
