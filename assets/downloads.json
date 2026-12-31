@@ -75,7 +75,19 @@
       "privacy": "swords-and-spells-privacy.html",
       "terms": "swords-and-spells-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "swords-and-spells-v1.5.1",
+          "asset": "app-release.apk",
+          "version": "1.5.1",
+          "date": "2026-12-31",
+          "sizeBytes": 81962048,
+          "virusTotal": "https://www.virustotal.com/gui/file/f7ede703d763149308605e594beee58a39627f5d98a0886f6f4f7d50b312e6e2",
+          "notes": [
+            "Version 1.5.1 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "gangland-blocks",
