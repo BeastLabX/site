@@ -152,6 +152,19 @@
       ]
     },
     {
+      "id": "stir-and-store",
+      "name": "Stir & Store",
+      "description": "Your personal offline recipe book. Save and share recipes, and add new ones using your camera or screenshots.",
+      "status": "coming-soon",
+      "ads": null,
+      "icon": null,
+      "minAndroid": null,
+      "privacy": null,
+      "terms": null,
+      "signed": false,
+      "releases": []
+    },
+    {
       "id": "more-coming-soon",
       "name": "More apps & games",
       "description": "More BeastLabX apps and games are in development.",
