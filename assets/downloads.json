@@ -132,11 +132,11 @@
       "description": "Keep an offline log of your camping trips and fishing catches, and share your adventures with others.",
       "status": "official",
       "ads": null,
-      "icon": "assets/camp-and-catch/icon.webp",
-      "minAndroid": null,
+      "icon": "assets/camp-and-catch/icon.png",
+      "minAndroid": "8.0",
       "privacy": null,
       "terms": null,
-      "signed": false,
+      "signed": true,
       "releases": []
     },
     {
