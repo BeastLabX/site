@@ -22,10 +22,22 @@
       "ads": "none",
       "icon": "assets/bunker-nation/icon.webp",
       "minAndroid": "8.0",
-      "privacy": null,
-      "terms": null,
+      "privacy": "bunker-nation-privacy.html",
+      "terms": "bunker-nation-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "bunker-nation-v3.0.0",
+          "asset": "BunkerNations-v3.0.0.apk",
+          "version": "3.0.0",
+          "date": "2026-12-31",
+          "sizeBytes": 31224201,
+          "virusTotal": "https://www.virustotal.com/gui/file/96f725c816a5392ab8db8e9c31ba5f91650506e3534005c59697abb102b3cc25",
+          "notes": [
+            "Version 3.0.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "buds-and-bullets",
