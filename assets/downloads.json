@@ -52,6 +52,19 @@
       "terms": null,
       "signed": false,
       "releases": []
+    },
+    {
+      "id": "gangland-blocks",
+      "name": "Gangland Blocks",
+      "description": "Match blocks, earn rewards and upgrade your city in a vintage gangster-themed puzzle and city-building game.",
+      "status": "official",
+      "ads": "none",
+      "icon": "assets/gangland-blocks/icon.webp",
+      "minAndroid": "8.0",
+      "privacy": "gangland-blocks-privacy.html",
+      "terms": "gangland-blocks-terms.html",
+      "signed": true,
+      "releases": []
     }
   ]
 }
