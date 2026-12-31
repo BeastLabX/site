@@ -155,14 +155,26 @@
       "id": "stir-and-store",
       "name": "Stir & Store",
       "description": "Your personal offline recipe book. Save and share recipes, and add new ones using your camera or screenshots.",
-      "status": "coming-soon",
+      "status": "official",
       "ads": "none",
       "icon": "assets/stir-and-store/icon.png",
       "minAndroid": "8.0",
       "privacy": "stir-and-store-privacy.html",
       "terms": "stir-and-store-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "stir-and-store-v1.0.0",
+          "asset": "stirstorev1.0.apk",
+          "version": "1.0.0",
+          "date": "2026-12-31",
+          "sizeBytes": 45505562,
+          "virusTotal": "https://www.virustotal.com/gui/file/10a0abbc14c4329f81217a56024ba616f7da9cbd33715b3f7574bc44b901e30b",
+          "notes": [
+            "Version 1.0.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "more-coming-soon",
