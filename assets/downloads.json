@@ -71,10 +71,10 @@
       "status": "official",
       "ads": "none",
       "icon": "assets/swords-and-spells/icon.png",
-      "minAndroid": null,
-      "privacy": null,
-      "terms": null,
-      "signed": false,
+      "minAndroid": "8.0",
+      "privacy": "swords-and-spells-privacy.html",
+      "terms": "swords-and-spells-terms.html",
+      "signed": true,
       "releases": []
     },
     {
