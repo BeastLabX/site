@@ -45,11 +45,11 @@
       "description": "Defend your farm against waves of attackers in a side-view action game.",
       "status": "official",
       "ads": "none",
-      "icon": null,
-      "minAndroid": null,
-      "privacy": null,
-      "terms": null,
-      "signed": false,
+      "icon": "assets/buds-and-bullets/icon.png",
+      "minAndroid": "8.0",
+      "privacy": "buds-and-bullets-privacy.html",
+      "terms": "buds-and-bullets-terms.html",
+      "signed": true,
       "releases": []
     },
     {
