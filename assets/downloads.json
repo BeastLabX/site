@@ -9,10 +9,22 @@
       "ads": "none",
       "icon": "assets/black-and-white/icon.png",
       "minAndroid": "8.0",
-      "privacy": null,
+      "privacy": "black-and-white-privacy.html",
       "terms": "black-and-white-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "black-and-white-v2.0.0",
+          "asset": "BlackAndWhite-v2.0.0.apk",
+          "version": "2.0.0",
+          "date": "2026-12-31",
+          "sizeBytes": 2040197,
+          "virusTotal": "https://www.virustotal.com/gui/file/52b3195e53e45cec07b05f0652d2607e94c44d5c5ae0a65d2868f1e41fd6a698",
+          "notes": [
+            "Version 2.0.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "bunker-nation",
