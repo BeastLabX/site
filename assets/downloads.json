@@ -50,7 +50,19 @@
       "privacy": "buds-and-bullets-privacy.html",
       "terms": "buds-and-bullets-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "buds-and-bullets-v9.0",
+          "asset": "BudsNBullets-v9.0-release.apk",
+          "version": "9.0",
+          "date": "2026-12-31",
+          "sizeBytes": 20373854,
+          "virusTotal": "https://www.virustotal.com/gui/file/856280f8e8472992eed0b92fadff5224294f4ed58704c2820bd9722f171fda2d",
+          "notes": [
+            "Version 9.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     },
     {
       "id": "swords-and-spells",
