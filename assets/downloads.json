@@ -64,7 +64,19 @@
       "privacy": "gangland-blocks-privacy.html",
       "terms": "gangland-blocks-terms.html",
       "signed": true,
-      "releases": []
+      "releases": [
+        {
+          "tag": "gangland-blocks-v2.0",
+          "asset": "GanglandBlocks-v2.0.apk.apk",
+          "version": "2.0",
+          "date": "2026-12-31",
+          "sizeBytes": 16052786,
+          "virusTotal": "https://www.virustotal.com/gui/file/25f1d39e5f6470dc139deb9333b2b447f6bb408549b2d6784010c8370c8e4ef3",
+          "notes": [
+            "Version 2.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
     }
   ]
 }
