@@ -114,6 +114,17 @@
       "signed": true,
       "releases": [
         {
+          "tag": "gangland-blocks-v2.1",
+          "asset": "GanglandBlocks.V2.1.apk",
+          "version": "2.1",
+          "date": "2027-01-01",
+          "sizeBytes": 16052786,
+          "virusTotal": "https://www.virustotal.com/gui/file/5b60375e9c42e3da9f4160ae48b9b7b49d6beb93a1b8ad121f7ba2caeba5a103",
+          "notes": [
+            "Version 2.1 update."
+          ]
+        },
+        {
           "tag": "gangland-blocks-v2.0",
           "asset": "GanglandBlocks-v2.0.apk.apk",
           "version": "2.0",
