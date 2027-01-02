@@ -39,6 +39,17 @@
       "signed": true,
       "releases": [
         {
+          "tag": "bunker-nation-v3.1.0",
+          "asset": "BunkerNations-v3.1.0.apk",
+          "version": "3.1.0",
+          "date": "2027-01-02",
+          "sizeBytes": 31221373,
+          "virusTotal": "https://www.virustotal.com/gui/file/24dcec185717cc4df9b325fdf0da9174a0b981fe94c4abf9bfb8f80e231958b5",
+          "notes": [
+            "Version 3.1.0 update."
+          ]
+        },
+        {
           "tag": "bunker-nation-v3.0.0",
           "asset": "BunkerNations-v3.0.0.apk",
           "version": "3.0.0",
