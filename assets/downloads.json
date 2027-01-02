@@ -232,6 +232,31 @@
       ]
     },
     {
+      "id": "fields-to-fortune",
+      "name": "Fields to Fortune",
+      "description": "Grow crops, raise animals, upgrade your farm and build a thriving farming business.",
+      "status": "official",
+      "ads": "none",
+      "icon": "assets/fields-to-fortune/icon.png",
+      "minAndroid": "8.0",
+      "privacy": "fields-to-fortune-privacy.html",
+      "terms": "fields-to-fortune-terms.html",
+      "signed": true,
+      "releases": [
+        {
+          "tag": "fields-to-fortune-v4.2.0",
+          "asset": "FieldsOfFortune-v4.2.0.apk",
+          "version": "4.2.0",
+          "date": "2027-01-02",
+          "sizeBytes": 16069775,
+          "virusTotal": "https://www.virustotal.com/gui/file/9834634f4e320aebaa380c41a1437347397efd8a3be456671340d8996e7f834b",
+          "notes": [
+            "Version 4.2.0 — first release on the BeastLabX website."
+          ]
+        }
+      ]
+    },
+    {
       "id": "more-coming-soon",
       "name": "More apps & games",
       "description": "More BeastLabX apps and games are in development.",
